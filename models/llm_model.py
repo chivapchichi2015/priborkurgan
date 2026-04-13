@@ -18,13 +18,12 @@ class LocalLLM:
             trust_remote_code=True
         )
 
-        # явно указываем cpu, чтобы избежать проблем с cuda
         self.model = AutoModelForCausalLM.from_pretrained(
             config.model_name,
-            torch_dtype=torch.float32,  # принудительно float32
-            device_map="cpu",  # принудительно cpu
+            torch_dtype=torch.float16,  # сжато, видюшка слабая
+            device_map="cpu",
             trust_remote_code=True,
-            low_cpu_mem_usage=True  # экономим память при загрузке
+            low_cpu_mem_usage=True
         )
 
         if not torch.cuda.is_available():

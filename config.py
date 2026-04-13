@@ -3,7 +3,6 @@ os.environ['HF_HUB_DISABLE_SYMLINKS_WARNING'] = '1'
 os.environ['HF_HUB_ENABLE_HF_TRANSFER'] = '0'
 
 # настройки приложения
-
 model_name = "Qwen/Qwen2-1.5B-Instruct"
 database_path = "chats.db"
 secret_key = "change-this-key"

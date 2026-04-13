@@ -3,7 +3,7 @@ from datetime import datetime
 
 chat_bp = Blueprint('chat', __name__)
 
-# глобальные объекты будут установлены из app.py
+# глобальные объекты (из app.py)
 llm = None
 db = None
 
